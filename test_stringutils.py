@@ -10,6 +10,9 @@ class CapitalizeTests(unittest.TestCase):
     def test_already_capitalized(self):
         self.assertEqual(capitalize("Hello"), "Hello")
 
+    def test_empty_string(self):
+        self.assertEqual(capitalize(""), "")
+
 
 class SlugifyTests(unittest.TestCase):
     def test_basic_sentence(self):
